@@ -1,0 +1,27 @@
+---
+query: generame un diagrama de clases para este código
+references:
+  - "File: /validar_dni.py"
+  - |-
+    Reference: Repository name: DSS_1erproyecto
+    Owner: anitauni
+    Current branch: main
+    Default branch: main
+generationTime: 2026-03-06T10:45:47.483Z
+---
+classDiagram
+    class ValidadorDNI {
+        -letras_dni: str
+        +__init__()
+        +validar(dni: str) bool
+        -limpiar_dni(dni: str) str
+        -validar_formato(dni: str) bool
+        -calcular_letra_esperada(numero: int) str
+    }
+    
+    class PruebasDNI {
+        -pruebas: list
+        +ejecutar_pruebas()
+    }
+    
+    PruebasDNI --> ValidadorDNI: utiliza
